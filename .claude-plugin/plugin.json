@@ -1,0 +1,27 @@
+{
+  "name": "alinor-procurement-calculations",
+  "displayName": "Alinor Procurement Calculator",
+  "version": "1.0.2",
+  "description": "20 procurement calculations for negotiations, supplier risk, sustainability, cash flow, pricing and spend analysis. Ask a question, paste figures or upload a spreadsheet.",
+  "author": {
+    "name": "Alinor",
+    "url": "https://alinor.ai/"
+  },
+  "homepage": "https://alinor.ai/",
+  "repository": "https://github.com/Product-At-Alinor/plugins-calculations",
+  "documentationUrl": "https://github.com/Product-At-Alinor/plugins-calculations#readme",
+  "supportUrl": "https://alinor.ai/faq/",
+  "privacyPolicyUrl": "https://alinor.ai/privacy/",
+  "termsOfServiceUrl": "https://alinor.ai/terms/",
+  "keywords": [
+    "procurement",
+    "negotiation",
+    "batna",
+    "supplier-risk",
+    "esg",
+    "working-capital",
+    "spend-analysis",
+    "alinor"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

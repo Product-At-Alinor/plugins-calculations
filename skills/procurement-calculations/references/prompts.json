@@ -1,0 +1,222 @@
+{
+  "BATNA Value": [
+    "How much better is our backup option than the current offer?",
+    "Calculate my BATNA value.",
+    "What’s our BATNA worth?",
+    "How do I calculate BATNA value?",
+    "I want to compare this deal with our best alternative.",
+    "What do we gain if we walk away?",
+    "How does the supplier’s offer compare with our fallback?",
+    "What’s the value gap between the two deals?",
+    "What would a better offer do to our BATNA gap?"
+  ],
+  "Negotiation Leverage Ratio": [
+    "Who has more leverage in this negotiation?",
+    "Calculate our negotiation leverage ratio.",
+    "How do I measure negotiating leverage?",
+    "We have more alternatives than they do. By how much?",
+    "What’s our leverage compared with the supplier’s?",
+    "I want to compare our options with theirs.",
+    "How does another qualified vendor change our leverage?",
+    "What if the supplier has twice as many options?",
+    "What does a leverage ratio of one mean?"
+  ],
+  "Concession Cost": [
+    "How much are we giving up for every euro we gain?",
+    "Calculate our concession cost.",
+    "What did that concession cost us relative to what we got?",
+    "How do I calculate concession cost?",
+    "I want to compare what we gave up with what we gained.",
+    "How expensive was the trade we made?",
+    "Which set of concessions cost us more per dollar gained?",
+    "What did we give up in exchange for the price cut?",
+    "How does the concession ratio change if they offer more?"
+  ],
+  "Win-Win Index": [
+    "How much of this deal benefits the buyer and supplier together?",
+    "Calculate the win-win index.",
+    "How do I measure the win-win index?",
+    "What share of the deal is our savings plus their retained margin?",
+    "I want to compare the win-win scores for these offers.",
+    "What happens if the supplier keeps more margin?",
+    "What’s the combined benefit as a percentage of the deal?",
+    "How much value did both sides retain?",
+    "How do buyer savings affect the win-win index?"
+  ],
+  "Risk-Adjusted Savings": [
+    "How much are we likely to save after accounting for risk?",
+    "Calculate risk-adjusted savings.",
+    "How do I adjust our savings for the chance of failure?",
+    "What savings can we expect if the project might fail?",
+    "I want to compare the expected savings from these projects.",
+    "What if there’s a 20% chance the savings fall through?",
+    "How much of the forecast is left after adjusting for risk?",
+    "Which project has the highest expected savings?",
+    "What happens to our savings if failure risk doubles?"
+  ],
+  "Supplier Concentration Risk": [
+    "Are we relying too heavily on a few suppliers?",
+    "Calculate supplier concentration risk.",
+    "How concentrated is our supplier spend?",
+    "How do I calculate the supplier spend HHI?",
+    "I want to measure dependence on our largest vendors.",
+    "Which category has the most concentrated spend?",
+    "How would splitting this contract change our concentration?",
+    "What happens if we consolidate these two suppliers?",
+    "Has our supplier concentration increased since last year?"
+  ],
+  "Single-Source Exposure": [
+    "How much of our category spend has no backup supplier?",
+    "Calculate single-source exposure.",
+    "What percentage of spend is sole-sourced?",
+    "How do I measure single-source exposure?",
+    "I want to see our dependence on sole suppliers.",
+    "Which categories rely most on suppliers we can’t replace?",
+    "How much of this category has no alternative source?",
+    "What if we qualify another supplier for these items?",
+    "Has our single-source exposure gone down?"
+  ],
+  "Contract Value at Risk": [
+    "How much of this contract is exposed to non-compliance risk?",
+    "Calculate contract value at risk.",
+    "What’s the contract value at risk?",
+    "How do I measure our exposure to non-compliance?",
+    "I want to compare the value at risk across contracts.",
+    "How much exposure would we have at 10% risk?",
+    "Which contract has the highest exposure?",
+    "What if the chance of non-compliance falls by half?",
+    "How much contract value is at risk across our suppliers?"
+  ],
+  "Carbon Cost per Unit": [
+    "How much CO₂e is associated with each unit we buy?",
+    "Calculate carbon cost per unit.",
+    "What are our emissions per item?",
+    "How do I calculate the carbon footprint per unit?",
+    "I want to compare emissions per part across suppliers.",
+    "What’s the carbon intensity of this purchase?",
+    "How many kilograms of CO₂e are there per tonne purchased?",
+    "Which supplier has lower emissions per unit?",
+    "What’s the footprint per item for this batch?"
+  ],
+  "Supplier ESG Score Weighting": [
+    "What’s this supplier’s weighted ESG score?",
+    "Calculate the supplier ESG score.",
+    "How do I weight ESG criteria?",
+    "I want to compare suppliers using our sustainability weights.",
+    "What happens if we give environmental performance more weight?",
+    "How much does governance contribute to the final score?",
+    "Can you combine our ESG ratings into one score?",
+    "Which supplier scores highest after weighting?",
+    "How does each sustainability criterion affect the result?"
+  ],
+  "Sustainable Spend Ratio": [
+    "What percentage of our spend goes to certified suppliers?",
+    "Calculate our sustainable spend ratio.",
+    "How do I measure sustainable spend?",
+    "How much of our purchasing meets our certification requirements?",
+    "I want to track certified spend by category.",
+    "What’s our share of sustainable purchasing?",
+    "Has our sustainable spend ratio improved?",
+    "What happens if this supplier loses its certification?",
+    "Which team has the highest percentage of certified spend?"
+  ],
+  "Days Payable Outstanding": [
+    "How long do we take to pay suppliers on average?",
+    "Calculate DPO.",
+    "What’s our days payable outstanding?",
+    "How do I work out DPO from accounts payable and COGS?",
+    "I want to compare payment days across years.",
+    "What’s our average supplier payment period?",
+    "How many days of payables do we have?",
+    "How would a higher payables balance affect DPO?",
+    "Did our DPO change last year?"
+  ],
+  "Working Capital Impact": [
+    "How much cash would we free up by paying ten days later?",
+    "Calculate the working capital impact.",
+    "How do I measure the cash impact of a DPO change?",
+    "What if we switch from 30 to 60 days?",
+    "I want to see the cash impact of shorter payment terms.",
+    "How much working capital would a five-day change release?",
+    "What happens to cash flow if DPO drops?",
+    "How much more cash do we need to pay suppliers earlier?",
+    "Compare the cash impact of these payment terms."
+  ],
+  "Early Payment Discount Value": [
+    "What’s the annualized value of this early payment discount?",
+    "Calculate early payment discount value.",
+    "How do I annualize a supplier discount?",
+    "I want to compare early payment offers.",
+    "What’s a 2% discount worth if we pay 20 days early?",
+    "How much would we save on this invoice by paying early?",
+    "What’s the yearly equivalent of the invoice discount?",
+    "How does paying ten days earlier affect the annualized value?",
+    "What’s the difference between the invoice saving and its annualized value?"
+  ],
+  "Cash Conversion Cycle": [
+    "How long is our cash tied up in the operating cycle?",
+    "Calculate our cash conversion cycle.",
+    "What’s our CCC?",
+    "How do I calculate CCC from DIO, DSO and DPO?",
+    "I want to see how quickly we turn inventory back into cash.",
+    "What happens to our cash cycle if customers pay sooner?",
+    "How do longer supplier terms affect our cash cycle?",
+    "Why is our cash conversion cycle negative?",
+    "Compare this year’s cash cycle with last year’s."
+  ],
+  "Should-Cost Variance": [
+    "How far above or below should-cost are we paying?",
+    "Calculate should-cost variance.",
+    "How do I measure the gap against should-cost?",
+    "What’s the percentage difference from our cost estimate?",
+    "I want to compare actual prices with should-cost by part.",
+    "Which parts are priced above should-cost?",
+    "How much below should-cost is this quote?",
+    "Why is the should-cost variance negative?",
+    "What if the supplier cuts the unit price?"
+  ],
+  "Category Spend Growth Rate": [
+    "How much has category spend grown since last year?",
+    "Calculate the category spend growth rate.",
+    "What’s our year-over-year spending change?",
+    "How do I measure category spend growth?",
+    "I want to compare this year’s spend with last year’s.",
+    "Which categories grew fastest?",
+    "Did packaging spend go up or down?",
+    "What percentage did our logistics spend fall by?",
+    "How has spend changed by category year over year?"
+  ],
+  "Price Index vs Market": [
+    "Are we paying above or below market?",
+    "Calculate our price index vs market.",
+    "How do I benchmark our purchase price?",
+    "What’s our premium over the market price?",
+    "I want to compare this quote with the market benchmark.",
+    "How much cheaper are we buying than the market?",
+    "Which items are priced above the benchmark?",
+    "What does a price index of 1.1 mean?",
+    "How does our unit price compare with the market rate?"
+  ],
+  "Supplier Innovation Value": [
+    "How much value has supplier innovation added relative to the contract?",
+    "Calculate supplier innovation value.",
+    "How do I measure the impact of supplier improvements?",
+    "What share of the contract value came from supplier-led improvements?",
+    "I want to compare innovation value across vendors.",
+    "How much did the supplier’s redesign contribute?",
+    "Which supplier generated the biggest improvement relative to contract size?",
+    "What percentage of contract value did these improvements generate?",
+    "How much value did our supplier’s ideas create?"
+  ],
+  "Total Addressable Spend": [
+    "How much of our spending can procurement actually influence?",
+    "Calculate total addressable spend.",
+    "What’s our addressable spend?",
+    "How do I work out spend under procurement’s influence?",
+    "I want to exclude costs procurement can’t control.",
+    "How much spend is left after exclusions?",
+    "What’s our sourcing opportunity in dollars?",
+    "How much of the budget can we realistically manage?",
+    "What if another category becomes addressable?"
+  ]
+}

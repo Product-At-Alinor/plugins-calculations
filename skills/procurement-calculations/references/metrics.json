@@ -1,0 +1,122 @@
+{
+  "BATNA Value": {
+    "formula": "best_alternative_value - current_offer_value",
+    "unit": "currency",
+    "meaning": "The difference in value between your best alternative to a negotiated agreement and the current offer.",
+    "rule": "Compare both from the same party’s perspective. A positive gap favors the alternative when higher values are better. For price quotes, confirm whether the figures represent costs or benefits. Preserve the subtraction order and label the sign."
+  },
+  "Negotiation Leverage Ratio": {
+    "formula": "your_alternatives / their_alternatives",
+    "unit": "ratio",
+    "meaning": "The strength of your alternatives relative to the other party’s alternatives.",
+    "rule": "Use counts or comparable strength scores on the same basis for both parties. A ratio above one means your measure is larger. Do not invent the other party’s options or infer bargaining power from counts alone."
+  },
+  "Concession Cost": {
+    "formula": "value_given_up / value_gained",
+    "unit": "ratio",
+    "meaning": "The value conceded for each unit of value received in a negotiation.",
+    "rule": "Use like-for-like valuations. When aggregating trades, divide total value conceded by total value gained. A zero gain makes the ratio undefined."
+  },
+  "Win-Win Index": {
+    "formula": "(buyer_savings + supplier_margin_retained) / total_deal_value",
+    "unit": "%",
+    "meaning": "The share of deal value represented by buyer savings and supplier margin retained together.",
+    "rule": "Use amounts in one currency. Convert a margin percentage only when its base is known. Show each contribution if asked. A combined share alone does not establish a fair split."
+  },
+  "Risk-Adjusted Savings": {
+    "formula": "gross_savings * (1 - failure_probability)",
+    "unit": "currency",
+    "meaning": "Expected savings after accounting for the possibility that the savings will not materialize.",
+    "rule": "Use the probability of failure. This model assumes zero savings on failure. Label estimates and keep scenarios separate."
+  },
+  "Supplier Concentration Risk": {
+    "formula": "sum(share ** 2 for share in supplier_spend_shares)",
+    "unit": "index",
+    "meaning": "How concentrated spend is across suppliers, measured by summing squared spend shares.",
+    "rule": "Group spend by unique supplier first. Use all suppliers in the same scope. Shares must sum to 100%. The index uses fractional shares on a 0 to 1 scale. One supplier gives 1. Higher values indicate greater concentration."
+  },
+  "Single-Source Exposure": {
+    "formula": "sole_supplier_spend / total_category_spend",
+    "unit": "%",
+    "meaning": "The share of category spend tied to suppliers with no alternative source.",
+    "rule": "Require evidence of sole-source status. Buying from one supplier does not establish that no alternative exists. Count each purchase once."
+  },
+  "Contract Value at Risk": {
+    "formula": "contract_value * noncompliance_probability",
+    "unit": "currency",
+    "meaning": "Contract value weighted by the probability of non-compliance.",
+    "rule": "Use the probability of non-compliance for the contract in scope. This is exposure under the stated model, not a forecast of the actual loss or penalty."
+  },
+  "Carbon Cost per Unit": {
+    "formula": "total_emissions / units_purchased",
+    "unit": "emissions per unit",
+    "meaning": "Emissions associated with each purchased unit.",
+    "rule": "Preserve the emissions unit and purchase unit, such as kg CO₂e per part. The supplied formula measures emissions intensity. No monetary carbon price is assumed."
+  },
+  "Supplier ESG Score Weighting": {
+    "formula": "sum(score * weight for each criterion)",
+    "unit": "score points",
+    "meaning": "The supplier’s overall environmental, social and governance score after weighting each criterion.",
+    "rule": "Use scores on a common scale. Match each criterion to its own weight. Weights must total 100%. Show criterion contributions on request. Do not silently normalize incomplete weights."
+  },
+  "Sustainable Spend Ratio": {
+    "formula": "certified_supplier_spend / total_spend",
+    "unit": "%",
+    "meaning": "The percentage of spend going to suppliers that meet the specified sustainability certification requirements.",
+    "rule": "Apply the defined certification rules for the period. Avoid counting spend twice when a supplier holds several certificates. Flag unknown certification status."
+  },
+  "Days Payable Outstanding": {
+    "formula": "(accounts_payable / cogs) * 365",
+    "unit": "days",
+    "meaning": "An estimate of how many days the organization takes to pay suppliers.",
+    "rule": "Use accounts payable and annual cost of goods sold in the same currency. Use a 365-day year. Do not silently annualize partial-year COGS or replace accounts payable with a different balance."
+  },
+  "Working Capital Impact": {
+    "formula": "dpo_change * average_daily_spend",
+    "unit": "currency",
+    "meaning": "The estimated cash-flow effect of a change in days payable outstanding.",
+    "rule": "Use new DPO minus old DPO in days. Under this convention a positive value represents cash retained longer and a negative value represents cash paid sooner. Separate timing effects from savings."
+  },
+  "Early Payment Discount Value": {
+    "formula": "discount_rate * invoice_value * (365 / days_early)",
+    "unit": "annualized currency",
+    "meaning": "The annualized value of an early payment discount on an invoice.",
+    "rule": "Use the number of days paid before the original due date. Distinguish the annualized amount from the one-time discount of rate times invoice value. The annualized amount is not an interest rate."
+  },
+  "Cash Conversion Cycle": {
+    "formula": "dio + dso - dpo",
+    "unit": "days",
+    "meaning": "The time cash is tied up across inventory, customer collections and supplier payments.",
+    "rule": "Use days inventory outstanding (DIO), days sales outstanding (DSO) and days payable outstanding (DPO) for the same scope. Preserve negative results."
+  },
+  "Should-Cost Variance": {
+    "formula": "(should_cost - actual_price) / should_cost",
+    "unit": "%",
+    "meaning": "The signed difference between the estimated should-cost and the actual purchase price as a share of should-cost.",
+    "rule": "Use the same specification, quantity basis and currency. A positive result means the actual price is below should-cost. A negative result means the actual price is above it."
+  },
+  "Category Spend Growth Rate": {
+    "formula": "(this_year_spend - last_year_spend) / last_year_spend",
+    "unit": "%",
+    "meaning": "The year-over-year change in spending within a category.",
+    "rule": "Use the same category, currency and comparable reporting windows. Negative growth indicates lower spend. If the prior period is zero, show the absolute change separately and mark the growth rate undefined."
+  },
+  "Price Index vs Market": {
+    "formula": "your_price / market_benchmark_price",
+    "unit": "ratio",
+    "meaning": "The purchase price relative to the market benchmark.",
+    "rule": "Match dates, specifications, quantities, units, currency and commercial terms. A ratio above 1 is above market. Below 1 is below market. For a premium or discount use (ratio minus 1) times 100%. Do not invent benchmarks."
+  },
+  "Supplier Innovation Value": {
+    "formula": "supplier_improvement_value / total_contract_value",
+    "unit": "%",
+    "meaning": "The value of supplier-led improvements as a share of total contract value.",
+    "rule": "Include only improvements attributable to the supplier. Use compatible time horizons and avoid double counting overlapping benefits."
+  },
+  "Total Addressable Spend": {
+    "formula": "total_organizational_spend - non_addressable_spend",
+    "unit": "currency",
+    "meaning": "The amount of organizational spend that procurement can influence or manage.",
+    "rule": "Apply the organization’s exclusion rules and reconcile overlapping exclusions. Report the amount. Show the percentage of total spend separately if requested."
+  }
+}
